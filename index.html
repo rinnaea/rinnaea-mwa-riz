@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Riz 💙🌷</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ---------- PAGE 1 ---------- */
+
+#page1{
+    width:100%;
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:
+    linear-gradient(
+    -45deg,
+    #dff1ff,
+    #bfdfff,
+    #ffffff,
+    #a9d6ff
+    );
+
+    background-size:400% 400%;
+    animation:gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+h1{
+    font-family:'Great Vibes',cursive;
+    font-size:5rem;
+    color:#1e4d8f;
+    z-index:10;
+}
+
+.subtitle{
+    color:#2f5e9e;
+    font-size:1.3rem;
+    margin-top:10px;
+    z-index:10;
+}
+
+.heroTulip{
+    font-size:8rem;
+    animation:floatFlower 3s ease-in-out infinite;
+    z-index:10;
+}
+
+@keyframes floatFlower{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-25px);}
+}
+
+.buttons{
+    margin-top:35px;
+    z-index:10;
+}
+
+button{
+    border:none;
+    border-radius:50px;
+    padding:15px 35px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+#yes{
+    background:#4b89dc;
+    color:white;
+}
+
+#yes:hover{
+    transform:scale(1.1);
+}
+
+#no{
+    position:absolute;
+    background:white;
+    color:#4b89dc;
+}
+
+/* ---------- FLOATING TULIPS ---------- */
+
+.floating{
+    position:absolute;
+    font-size:40px;
+    opacity:.25;
+    animation:rise linear infinite;
+}
+
+@keyframes rise{
+    from{
+        transform:translateY(120vh);
+    }
+    to{
+        transform:translateY(-150px);
+    }
+}
+
+/* ---------- PAGE 2 ---------- */
+
+#page2{
+    display:none;
+    width:100%;
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+
+    background:
+    linear-gradient(
+    135deg,
+    #e7f5ff,
+    #cce8ff,
+    #ffffff,
+    #d9efff
+    );
+
+    animation:gradientMove 12s ease infinite;
+}
+
+.overlay{
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.bouquet{
+    width:450px;
+    max-width:90%;
+    border-radius:20px;
+    box-shadow:0 0 40px rgba(0,0,0,.15);
+    animation:bouquetFloat 4s ease-in-out infinite;
+}
+
+@keyframes bouquetFloat{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-20px);}
+}
+
+.message{
+    margin-top:25px;
+    font-family:'Great Vibes',cursive;
+    font-size:4rem;
+    color:#2d5fa3;
+}
+
+.text{
+    margin-top:20px;
+    max-width:800px;
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.7rem;
+    color:#2a4672;
+    line-height:1.6;
+}
+
+/* ---------- BLOOM ANIMATION ---------- */
+
+.bloom{
+    position:absolute;
+    pointer-events:none;
+    font-size:25px;
+    animation:bloomAnim 2s forwards;
+}
+
+@keyframes bloomAnim{
+
+    0%{
+        transform:scale(0);
+        opacity:0;
+    }
+
+    50%{
+        transform:scale(2.5);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(5);
+        opacity:0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<div id="page1">
+
+<div class="heroTulip">🌷</div>
+
+<h1>Helloo Love Love Nako 💙</h1>
+
+<p class="subtitle">
+I love youu sooo muchhh! 🌷🤍
+</p>
+
+<div class="buttons">
+<button id="yes">Yes 🌷</button>
+<button id="no">No 🙈</button>
+</div>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div id="page2">
+
+<div class="overlay">
+
+<img
+class="bouquet"
+src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1200&q=80"
+alt="Tulip Bouquet">
+
+<div class="message">
+A Bouquet Just For You, Riz 🌷
+</div>
+
+<div class="text">
+Helloo love love nako, 💙<br><br>
+
+I love youu sooo muchhh! 🌷🤍<br><br>
+
+Thank you for making my days brighter,
+for making me smile even on difficult days,
+and for being one of the most precious people in my life.<br><br>
+
+You deserve all the flowers in the world,
+so here's a field of tulips blooming just for you. 🌷🌷🌷<br><br>
+
+I love you endlessly, Riz. 💙
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+/* Create floating tulips */
+
+function createTulips(page){
+
+    for(let i=0;i<40;i++){
+
+        let flower=document.createElement("div");
+
+        flower.className="floating";
+        flower.innerHTML="🌷";
+
+        flower.style.left=Math.random()*100+"%";
+        flower.style.animationDuration=
+        (8+Math.random()*10)+"s";
+
+        flower.style.fontSize=
+        (25+Math.random()*35)+"px";
+
+        flower.style.animationDelay=
+        Math.random()*5+"s";
+
+        page.appendChild(flower);
+    }
+}
+
+createTulips(document.getElementById("page1"));
+createTulips(document.getElementById("page2"));
+
+/* Moving NO button */
+
+const noBtn=document.getElementById("no");
+
+function moveButton(){
+
+    const x=Math.random()*(window.innerWidth-150);
+    const y=Math.random()*(window.innerHeight-100);
+
+    noBtn.style.left=x+"px";
+    noBtn.style.top=y+"px";
+}
+
+noBtn.addEventListener("mouseover",moveButton);
+noBtn.addEventListener("click",moveButton);
+
+/* YES button */
+
+document.getElementById("yes").onclick=function(){
+
+    document.getElementById("page1").style.display="none";
+    document.getElementById("page2").style.display="block";
+};
+
+/* Blooming tulips on click */
+
+document.addEventListener("click",function(e){
+
+    if(document.getElementById("page2").style.display==="block"){
+
+        for(let i=0;i<8;i++){
+
+            let bloom=document.createElement("div");
+
+            bloom.className="bloom";
+            bloom.innerHTML="🌷";
+
+            bloom.style.left=
+            (e.pageX+(Math.random()*100-50))+"px";
+
+            bloom.style.top=
+            (e.pageY+(Math.random()*100-50))+"px";
+
+            document.body.appendChild(bloom);
+
+            setTimeout(()=>{
+                bloom.remove();
+            },2000);
+        }
+    }
+});
+
+</script>
+
+</body>
+</html>
